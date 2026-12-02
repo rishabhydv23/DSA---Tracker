@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0724-find-pivot-index) |
 | [0881-boats-to-save-people](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0881-boats-to-save-people) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1991-find-the-middle-index-in-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2574-left-and-right-sum-differences) |
 ## Sorting
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0724-find-pivot-index) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1991-find-the-middle-index-in-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
@@ -74,4 +76,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0643-maximum-average-subarray-i) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
