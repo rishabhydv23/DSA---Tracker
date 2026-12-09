@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0844-backspace-string-compare) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Stack
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0724-find-pivot-index) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1991-find-the-middle-index-in-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1991-find-the-middle-index-in-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2574-left-and-right-sum-differences) |
@@ -77,6 +79,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0643-maximum-average-subarray-i) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1652-defuse-the-bomb](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1652-defuse-the-bomb) |
+## Binary Search
+|  |
+| ------- |
+| [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 <!---LeetCode Topics End-->
