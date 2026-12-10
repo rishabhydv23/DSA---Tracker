@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0567-permutation-in-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0844-backspace-string-compare](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0881-boats-to-save-people) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0844-backspace-string-compare) |
 | [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0523-continuous-subarray-sum](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0523-continuous-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0567-permutation-in-string) |
 ## Math
 |  |
 | ------- |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0209-minimum-size-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
