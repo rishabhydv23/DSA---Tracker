@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1652-defuse-the-bomb](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1652-defuse-the-bomb) |
 | [1991-find-the-middle-index-in-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1991-find-the-middle-index-in-array) |
+| [2270-number-of-ways-to-split-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2574-left-and-right-sum-differences) |
 ## Sorting
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1991-find-the-middle-index-in-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1991-find-the-middle-index-in-array) |
+| [2270-number-of-ways-to-split-array](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
