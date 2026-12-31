@@ -141,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1791-find-center-of-star-graph) |
+## Database
+|  |
+| ------- |
+| [1045-customers-who-bought-all-products](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1045-customers-who-bought-all-products) |
 <!---LeetCode Topics End-->
