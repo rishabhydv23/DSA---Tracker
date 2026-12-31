@@ -137,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0594-longest-harmonious-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
