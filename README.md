@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0278-first-bad-version) |
 | [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
 ## Design
 |  |
@@ -149,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [1045-customers-who-bought-all-products](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1045-customers-who-bought-all-products) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
