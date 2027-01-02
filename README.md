@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0844-backspace-string-compare) |
 | [1208-get-equal-substrings-within-budget](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1208-get-equal-substrings-within-budget) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1796-second-largest-digit-in-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/rishabhydv23/DSA---Tracker/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Stack
 |  |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0594-longest-harmonious-subsequence) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rishabhydv23/DSA---Tracker/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rishabhydv23/DSA---Tracker/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
